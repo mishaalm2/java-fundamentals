@@ -1,16 +1,23 @@
 public class ArrayRowLengths {
-
     public static void main(String[] args) {
         int[][] numbers = {
-                {1, 2, 3, 4},
-                {5, 6, 7, 8},
-                {9, 10, 11, 12}
+                { 1, 2, 3, 4 },
+                { 5, 6, 7, 8 },
+                { 9, 10, 11, 12 }
         };
 
-        System.out.println("The number of " + "rows is " + numbers.length);
+        int sum = 0;
 
-        for (int index = 0; index < numbers.length; index++) {
-            System.out.println("The number of " + "columns in row " + index + " is " + numbers[index].length);
+        System.out.println("--- Array Contents ---");
+
+        for (int[] row : numbers) {
+            for (int value : row) {
+                System.out.print(value + "\t");
+                sum += value;
+            }
+            System.out.println();
         }
+
+        System.out.println("\nThe sum of all values is: " + sum);
     }
 }
