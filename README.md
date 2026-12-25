@@ -127,6 +127,14 @@ Generics, stack and queue.
 | [`GameStack.java`](generics-and-collections/GameStack.java) | Pushes game names on a Stack |
 | [`CustomerQueue.java`](generics-and-collections/CustomerQueue.java) | Adds and removes customers in a Queue |
 
+## aws-lambda
+
+A function for AWS Lambda. It needs the aws-lambda-java-core library.
+
+| File | What it does |
+|---|---|
+| [`DiceRoller.java`](aws-lambda/DiceRoller.java) | Rolls a dice and returns the result as JSON |
+
 ## How to run
 
 Open a folder in the terminal, then:
